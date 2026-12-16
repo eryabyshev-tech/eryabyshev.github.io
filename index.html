@@ -3,26 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Евгений Рябышев — Product Engineer</title>
-<meta name="description" content="Евгений Рябышев — product engineer. Затащу продукт в соло или встану техлидом и доведу его с командой: архитектура, backend, инфраструктура, delivery. Разработка под ключ, технический аудит, консультации.">
+<title>Дебаж с ноги — Telegram-канал про свои продукты</title>
+<meta name="description" content="Запуски, pet-проекты, реклама SaaS и честные цифры. Подпишись на «Дебаж с ноги» в Telegram.">
 <link rel="canonical" href="https://debug-leg.ru/">
 <meta name="author" content="Евгений Рябышев">
 <meta name="theme-color" content="#D92211">
 <meta name="color-scheme" content="light">
 
-<meta property="og:type" content="profile">
-<meta property="og:site_name" content="Евгений Рябышев">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Дебаж с ноги">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://debug-leg.ru/">
-<meta property="og:title" content="Евгений Рябышев — Product Engineer">
-<meta property="og:description" content="Затащу продукт в соло или встану техлидом и доведу его с командой. Backend, инфраструктура, архитектура, delivery.">
+<meta property="og:title" content="Дебаж с ноги — подпишись в Telegram">
+<meta property="og:description" content="Запуски своих продуктов, реклама и честные цифры. Без воды.">
 <meta property="og:image" content="https://debug-leg.ru/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Евгений Рябышев в красной шапке, подпись Product Engineer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Евгений Рябышев — Product Engineer">
-<meta name="twitter:description" content="Затащу продукт в соло или встану техлидом и доведу его с командой.">
+<meta name="twitter:title" content="Дебаж с ноги — Telegram">
+<meta name="twitter:description" content="Запуски, pet-проекты, реклама SaaS. Подпишись.">
 <meta name="twitter:image" content="https://debug-leg.ru/assets/og.jpg">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -31,14 +30,14 @@
 <link rel="preload" href="assets/fonts/onest-var-cyr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="debug-leg/landing.css">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержанию</a>
 
-<!-- КРАСНАЯ ШАПКА: фирменный элемент сайта -->
-<header class="cap" id="cap">
+<header class="cap cap--landing" id="cap">
   <div class="cap__in">
-    <a class="cap__logo" href="#top" aria-label="Евгений Рябышев — на главную">
+    <a class="cap__logo" href="#top" aria-label="Дебаж с ноги — на главную">
       <svg class="mark" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
         <path d="M7.2 20.2C7.2 10.6 11 4.2 16 4.2s8.8 6.4 8.8 16z" fill="currentColor"/>
         <path d="M11.4 6.6v13.4M16 4.6v15.4M20.6 6.6v13.4" stroke="#D92211" stroke-width="1.2" fill="none" opacity=".5"/>
@@ -47,252 +46,38 @@
       </svg>
       <span class="cap__name">Дебаж с ноги</span>
     </a>
-    <nav class="cap__nav" aria-label="Основная навигация">
-      <a href="#about">Обо мне</a>
-      <a href="#projects">Проекты</a>
-      <a href="#experience">Опыт</a>
-      <a href="#services">Помощь</a>
-      <a href="#content">Канал</a>
-    </nav>
-    <a class="cap__cta" href="https://t.me/eryabyshev_debug_leg" target="_blank" rel="noopener">Написать</a>
+    <a class="cap__cta" href="https://t.me/debug_leg" target="_blank" rel="noopener">Подписаться</a>
   </div>
 </header>
 
 <main id="main">
   <span id="top"></span>
-
-  <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        <p class="kicker" data-reveal>Product Engineer</p>
-        <h1 class="hero__title" id="hero-title" data-reveal style="--d:60ms">
-          <span>Евгений</span>
-          <span>Рябышев</span>
-        </h1>
-        <p class="hero__lead" data-reveal style="--d:140ms">
-          Затащу продукт в соло. Или встану техлидом и доведу его с командой.
-        </p>
-        <p class="hero__sub" data-reveal style="--d:200ms">
-          Беру задачу на уровне «нужно, чтобы это работало и приносило деньги» и довожу
-          до прода: архитектура, backend, инфраструктура, delivery. Без стадии
-          «ждём, пока кто-нибудь придумает, как это сделать».
-        </p>
-        <div class="hero__actions" data-reveal style="--d:260ms">
-          <a class="btn btn--solid" href="https://t.me/eryabyshev_debug_leg" target="_blank" rel="noopener">Написать в Telegram</a>
-          <a class="btn btn--ghost" href="#projects">Смотреть проекты</a>
-        </div>
-      </div>
-
-      <figure class="portrait" id="portrait">
-        <div class="portrait__stack">
-          <picture class="portrait__img portrait__img--front">
-            <source type="image/webp" srcset="assets/portrait-front-560.webp 560w, assets/portrait-front-900.webp 900w" sizes="(max-width: 720px) 88vw, 420px">
-            <img src="assets/portrait-front-900.jpg" srcset="assets/portrait-front-560.jpg 560w, assets/portrait-front-900.jpg 900w" sizes="(max-width: 720px) 88vw, 420px" width="900" height="900" alt="Евгений Рябышев анфас: красная вязаная шапка, очки, борода, на фоне мятой бумаги" fetchpriority="high" decoding="async">
-          </picture>
-          <picture class="portrait__img portrait__img--back" aria-hidden="true">
-            <source type="image/webp" srcset="assets/portrait-back-560.webp 560w, assets/portrait-back-900.webp 900w" sizes="(max-width: 720px) 88vw, 420px">
-            <img src="assets/portrait-back-900.jpg" srcset="assets/portrait-back-560.jpg 560w, assets/portrait-back-900.jpg 900w" sizes="(max-width: 720px) 88vw, 420px" width="900" height="900" alt="" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <figcaption class="portrait__cap">
-          <button class="portrait__btn" type="button" id="portrait-toggle" aria-pressed="false">
-            <span aria-hidden="true">↺</span> вид: <span id="portrait-state">анфас</span>
-          </button>
-        </figcaption>
-      </figure>
-    </div>
-    <p class="hero__note" data-parallax="0.06">та самая красная шапка</p>
-  </section>
-
-  <!-- ОБО МНЕ -->
-  <section class="band" id="about" aria-labelledby="about-title">
+  <section class="mini" aria-labelledby="hero-title">
     <div class="wrap">
-      <p class="sec-num" data-reveal>01 — обо мне</p>
-      <div class="split">
-        <h2 class="sec-title" id="about-title" data-reveal>Инженер продукта, а не закрывашка тикетов</h2>
-        <div class="prose">
-          <p data-reveal>Тикет — это следствие. Я работаю с причиной: что должно случиться в бизнесе,
-            какой минимальной системой это достигается и кто её потом будет поддерживать.
-            Иногда правильный ответ — новый сервис. Иногда — одна таблица и cron.
-            Иногда — честное «это делать не надо».</p>
-          <p data-reveal style="--d:80ms">Мой рабочий диапазон: архитектура, backend, инфраструктура, delivery.
-            Могу закрыть продукт в одиночку — от схемы данных до деплоя и метрик.
-            Могу встать техническим лидером: разложить систему на части, поставить задачи,
-            держать темп и не разменять качество на сроки.</p>
-          <p data-reveal style="--d:160ms">Люблю продукты, где вся сложность внутри, а снаружи — кнопка, которая просто работает.</p>
-        </div>
-      </div>
-      <ul class="facts" aria-label="Коротко о профиле">
-        <li data-reveal><b>Соло</b><span>продукт от идеи до прода без команды</span></li>
-        <li data-reveal style="--d:70ms"><b>Техлид</b><span>архитектура, задачи, темп команды</span></li>
-        <li data-reveal style="--d:140ms"><b>Backend + инфра</b><span>данные, сервисы, деплой, эксплуатация</span></li>
+      <p class="kicker" data-reveal>t.me/debug_leg</p>
+      <h1 class="lp-hero__title" id="hero-title" data-reveal style="--d:60ms">Пилю своё. Пишу, сколько это стоит.</h1>
+      <p class="lp-hero__sub" data-reveal style="--d:120ms">
+        Канал Евгения Рябышева «Дебаж 🪲 с ноги 🦶» — запуски, реклама SaaS и цифры без ретуши.
+      </p>
+      <ul class="mini-bullets">
+        <li data-reveal style="--d:160ms">Свои продукты: Speech to Text, Кулер</li>
+        <li data-reveal style="--d:200ms">Google Ads vs Директ, CAC/LTV, воронки</li>
+        <li data-reveal style="--d:240ms">Честные цифры — даже когда $35 дали ноль показов</li>
       </ul>
-    </div>
-  </section>
-
-  <!-- ПРОЕКТЫ -->
-  <section class="band band--projects" id="projects" aria-labelledby="projects-title">
-    <div class="wrap">
-      <p class="sec-num" data-reveal>02 — избранные проекты</p>
-      <h2 class="sec-title" id="projects-title" data-reveal>Что сделано и что именно сделал я</h2>
-
-      <article class="sheet" data-reveal>
-        <header class="sheet__head">
-          <h3>Scale.Earth <span class="alt">«Масштаб»</span></h3>
-          <p class="role">Кофаундер · backend и инфраструктура</p>
-        </header>
-        <div class="sheet__body">
-          <p>Онлайн-конструктор карт. Весь backend и инфраструктура — мои: от схемы данных
-            до деплоя и эксплуатации. Плюс техническая часть команды из 3–4 человек:
-            ставил задачи на UI и держал общую архитектуру.</p>
-          <p class="hard"><span class="tag">Самое злое</span> рендеринг карты: геометрия, объёмы данных
-            и требование «должно летать в браузере, а не думать 8 секунд».</p>
-        </div>
-        <footer class="sheet__foot">
-          <a class="link" href="https://scale.earth/" target="_blank" rel="noopener">Открыть scale.earth</a>
-        </footer>
-      </article>
-
-      <article class="sheet sheet--metric" data-reveal>
-        <header class="sheet__head">
-          <h3>Speech to Text</h3>
-          <p class="role">Соло: продукт, разработка, поддержка</p>
-        </header>
-        <div class="sheet__body">
-          <p>Расширение для Chrome. Начиналось как попытка сделать анонимную транскрибацию —
-            без «просто загрузите свой голос в чужое облако». Два режима: локальное распознавание
-            прямо в браузере пользователя и Whisper API, когда нужна точность.</p>
-          <p class="hard"><span class="tag">Роль</span> здесь всё моё: и продукт, и код, и пользователи,
-            которые пишут «а можно ещё вот так».</p>
-        </div>
-        <div class="metric">
-          <b>1000</b>
-          <span>WAU — недельная активная аудитория</span>
-        </div>
-        <footer class="sheet__foot">
-          <a class="link" href="https://chromewebstore.google.com/detail/speech-to-text/jolafoahioipbnbjpcfjfgfiililnoih" target="_blank" rel="noopener">Открыть в Chrome Web Store</a>
-        </footer>
-      </article>
-
-      <article class="sheet" data-reveal>
-        <header class="sheet__head">
-          <h3>The Signal</h3>
-          <p class="role">Консультант · местами разработка</p>
-        </header>
-        <div class="sheet__body">
-          <p>Подключился как консультант по технической части, дальше залез в разработку.
-            Стек: Supabase + React. Основной вклад — решения и направление, а не количество коммитов.</p>
-        </div>
-        <footer class="sheet__foot">
-          <a class="link" href="https://the-signal.ru/inbox" target="_blank" rel="noopener">Открыть the-signal.ru</a>
-        </footer>
-      </article>
-    </div>
-  </section>
-
-  <!-- ОПЫТ -->
-  <section class="band" id="experience" aria-labelledby="experience-title">
-    <div class="wrap">
-      <p class="sec-num" data-reveal>03 — опыт</p>
-      <h2 class="sec-title" id="experience-title" data-reveal>Продакшн под нагрузкой</h2>
-      <ol class="exp">
-        <li data-reveal>
-          <h3>Ростелеком <span class="alt">команда CRM</span></h3>
-          <p>Собрал и запустил Scrum-процесс внутри команды: внятные итерации и приоритеты
-            вместо «сделайте всё к пятнице».</p>
-        </li>
-        <li data-reveal style="--d:70ms">
-          <h3>Lamoda <span class="alt">команда WMS</span></h3>
-          <p>В одиночку сделал новую версию приёмки товара на склад. Складская логика ошибок
-            не прощает: промахнулся в приёмке — промахнулся в остатках.</p>
-        </li>
-        <li data-reveal style="--d:140ms">
-          <h3>FunCorp <span class="alt">проект Yeep</span></h3>
-          <p>Спроектировал billing и механизм shared economy на блокчейне TRON.</p>
-        </li>
-        <li data-reveal style="--d:210ms">
-          <h3>Самокат</h3>
-          <p class="muted">Детали пока под NDA.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- OPEN SOURCE -->
-  <section class="band band--oss" id="oss" aria-labelledby="oss-title">
-    <div class="wrap oss">
-      <div>
-        <p class="sec-num" data-reveal>04 — open source</p>
-        <h2 class="sec-title" id="oss-title" data-reveal>Код, который можно просто открыть</h2>
-        <p class="prose" data-reveal>Без обещаний и маркетинга: репозиторий открыт, заходите и смотрите.</p>
+      <div class="lp-hero__actions" data-reveal style="--d:280ms">
+        <a class="btn btn--solid btn--lg" href="https://t.me/debug_leg" target="_blank" rel="noopener">Подписаться в Telegram</a>
       </div>
-      <a class="oss__link" href="https://github.com/eryabyshev/open-notebook-app" target="_blank" rel="noopener" data-reveal>
-        <span class="mono">github.com/eryabyshev</span>
-        <b>open-notebook-app</b>
-      </a>
+      <p class="hero__note" data-reveal style="--d:320ms;text-align:left;margin-top:clamp(20px,3vw,28px);padding:0">
+        Также на YouTube: @debug_leg
+      </p>
     </div>
   </section>
 
-  <!-- УСЛУГИ -->
-  <section class="band" id="services" aria-labelledby="services-title">
+  <section class="cta" id="subscribe" aria-labelledby="cta-title" style="padding-top:0">
     <div class="wrap">
-      <p class="sec-num" data-reveal>05 — чем могу помочь</p>
-      <h2 class="sec-title" id="services-title" data-reveal>Три честных формата</h2>
-      <dl class="svc">
-        <div data-reveal>
-          <dt>Разработка под ключ</dt>
-          <dd>От постановки задачи до работающего прода. Отвечаю за результат, а не за списанные часы.</dd>
-        </div>
-        <div data-reveal style="--d:70ms">
-          <dt>Технический аудит</dt>
-          <dd>Смотрю архитектуру, инфраструктуру и процесс. Говорю прямо: что горит, что подождёт,
-            а что надо выкинуть и не жалеть.</dd>
-        </div>
-        <div data-reveal style="--d:140ms">
-          <dt>Консультации</dt>
-          <dd>Разбор конкретной задачи: архитектура, стек, найм, приоритеты. Час предметного
-            разговора вместо месяца гаданий.</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- КАНАЛ -->
-  <section class="band band--content" id="content" aria-labelledby="content-title">
-    <div class="wrap">
-      <p class="sec-num" data-reveal>06 — «Дебаж с ноги»</p>
-      <h2 class="sec-title" id="content-title" data-reveal>Пишу и рассказываю, как это работает изнутри</h2>
-      <p class="prose prose--wide" data-reveal>Канал про инженерию продукта без душноты: как ломается прод,
-        как это чинится, почему решения принимаются именно так — и что из этого потом стыдно вспоминать.</p>
-      <div class="chan">
-        <a class="chan__item" href="https://t.me/debug_leg" target="_blank" rel="noopener" data-reveal>
-          <span class="mono">Telegram</span>
-          <b>t.me/debug_leg</b>
-          <span class="chan__hint">канал, короткие разборы и заметки</span>
-        </a>
-        <a class="chan__item" href="https://www.youtube.com/@debug_leg" target="_blank" rel="noopener" data-reveal style="--d:80ms">
-          <span class="mono">YouTube</span>
-          <b>@debug_leg</b>
-          <span class="chan__hint">видео: разборы и практика</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta" id="contact" aria-labelledby="cta-title">
-    <div class="wrap">
-      <svg class="cta__mark" viewBox="0 0 32 32" width="46" height="46" aria-hidden="true" focusable="false" data-reveal>
-        <path d="M7.2 20.2C7.2 10.6 11 4.2 16 4.2s8.8 6.4 8.8 16z" fill="currentColor"/>
-        <path d="M11.4 6.6v13.4M16 4.6v15.4M20.6 6.6v13.4" stroke="#EFECE4" stroke-width="1.2" fill="none" opacity=".5"/>
-        <rect x="5.6" y="19.6" width="20.8" height="7" rx="2" fill="currentColor"/>
-        <path d="M5.6 23.1h20.8" stroke="#EFECE4" stroke-width="1.2" opacity=".4"/>
-      </svg>
-      <h2 class="cta__title" id="cta-title" data-reveal>Есть задача?<br>Дебажим с ноги.</h2>
-      <p class="cta__sub" data-reveal style="--d:80ms">Расскажите, что нужно сделать. Отвечу по делу:
-        возьмусь, не возьмусь или подскажу, куда смотреть.</p>
-      <a class="btn btn--solid btn--lg" href="https://t.me/eryabyshev_debug_leg" target="_blank" rel="noopener" data-reveal style="--d:160ms">Написать в Telegram</a>
+      <h2 class="cta__title" id="cta-title" data-reveal style="font-size:clamp(1.4rem,4vw,2.2rem)">Ещё раз, коротко</h2>
+      <p class="cta__sub" data-reveal style="--d:60ms">Один клик — и ты в канале.</p>
+      <a class="btn btn--solid" href="https://t.me/debug_leg" target="_blank" rel="noopener" data-reveal style="--d:120ms">Подписаться в Telegram</a>
     </div>
   </section>
 </main>
@@ -301,359 +86,18 @@
   <div class="wrap foot__in">
     <p class="mono">© 2026 Евгений Рябышев · debug-leg.ru</p>
     <nav class="foot__nav" aria-label="Ссылки">
-      <a href="https://t.me/debug_leg" target="_blank" rel="noopener">Telegram-канал</a>
+      <a href="/eryabyshev/">О Евгении</a>
+      <a href="https://t.me/debug_leg" target="_blank" rel="noopener">Telegram</a>
       <a href="https://www.youtube.com/@debug_leg" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://github.com/eryabyshev/open-notebook-app" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://t.me/eryabyshev_debug_leg" target="_blank" rel="noopener">Написать лично</a>
     </nav>
   </div>
 </footer>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Евгений Рябышев",
-  "jobTitle": "Product Engineer",
-  "url": "https://debug-leg.ru/",
-  "image": "https://debug-leg.ru/assets/og.jpg",
-  "description": "Product engineer: архитектура, backend, инфраструктура и delivery. Разработка под ключ, технический аудит, консультации.",
-  "knowsAbout": ["Product engineering", "Backend", "Инфраструктура", "Архитектура", "Delivery"],
-  "sameAs": [
-    "https://t.me/debug_leg",
-    "https://www.youtube.com/@debug_leg",
-    "https://github.com/eryabyshev/open-notebook-app"
-  ]
-}
-</script>
 <script src="main.js" defer></script>
-<script data-pplx-inline-edit>
-(function () {
-  if (window === window.top) return;
-
-  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
-  const MAX_FONT_BYTES = 500 * 1024;
-  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
-  let scrollForwarding = false;
-  let scrollRaf = 0;
-  let trustedTopOrigin = null;
-
-  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
-  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
-  // across multiple labels.
-  function matchesAllowedOrigin(origin) {
-    if (!origin) return false;
-    for (const entry of allowedParentOrigins) {
-      if (!entry.includes("*")) {
-        if (entry === origin) return true;
-        continue;
-      }
-      const pattern = new RegExp(
-        "^" +
-          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
-          "$",
-      );
-      if (pattern.test(origin)) return true;
-    }
-    return false;
-  }
-
-  // Trust decision: when the sender is same-origin-visible (event.origin is a
-  // real origin like https://www.perplexity.ai) we trust event.origin directly.
-  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
-  // broker's stamped `parentOrigin` to identify the top window. The fallback
-  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
-  // on the response path (see postToTrustedTop) to ensure replies can't be
-  // delivered to anyone but the actual top window of that claimed origin.
-  function getTrustedParentOrigin(event) {
-    const forwardedParentOrigin =
-      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
-    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
-    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
-  }
-
-  // All responses go to window.top with targetOrigin = the allowlisted origin.
-  // An attacker that iframes us inside their own null-origin broker can claim
-  // any parentOrigin they like, but the browser will drop the reply whenever
-  // the real top's origin doesn't match — so the screenshot never leaves.
-  function postToTrustedTop(message) {
-    if (!trustedTopOrigin) return;
-    try {
-      window.top.postMessage(message, trustedTopOrigin);
-    } catch (_error) {}
-  }
-
-  function inlineAll(original, clone) {
-    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
-
-    try {
-      const computedStyle = getComputedStyle(original);
-      // cssText on a computed style is the serialized declaration in modern
-      // Chromium/Safari — a single read beats enumerating ~400 longhand
-      // properties. Firefox returns "" here, so we fall back on empty.
-      const serialized = computedStyle.cssText;
-      if (serialized) {
-        clone.style.cssText = serialized;
-      } else {
-        const parts = new Array(computedStyle.length);
-        for (let index = 0; index < computedStyle.length; index += 1) {
-          const property = computedStyle[index];
-          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
-        }
-        clone.style.cssText = parts.join("");
-      }
-    } catch (_error) {}
-
-    const originalChildren = original.children;
-    const clonedChildren = clone.children;
-    for (
-      let index = 0;
-      index < originalChildren.length && index < clonedChildren.length;
-      index += 1
-    ) {
-      inlineAll(originalChildren[index], clonedChildren[index]);
-    }
-  }
-
-  function extractFontUrl(srcValue) {
-    const matches = [
-      ...srcValue.matchAll(
-        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
-      ),
-    ];
-    if (matches.length === 0) return null;
-    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
-    if (woff2) return woff2[1];
-    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
-    if (woff) return woff[1];
-    return matches[0][1];
-  }
-
-  // Cache resolved font URL -> data URI across captures. Fonts on a page
-  // essentially never change, and a batch run emits multiple captures back to
-  // back — without this we'd refetch + re-base64 every time.
-  const fontDataUriCache = new Map();
-  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
-
-  async function fetchAsDataUri(url) {
-    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
-    let dataUri = null;
-    try {
-      const response = await fetch(url, { mode: "cors", credentials: "omit" });
-      if (response.ok) {
-        const blob = await response.blob();
-        if (blob.size <= MAX_FONT_BYTES) {
-          dataUri = await new Promise((resolve) => {
-            const reader = new FileReader();
-            reader.onloadend = () =>
-              resolve(typeof reader.result === "string" ? reader.result : null);
-            reader.onerror = () => resolve(null);
-            reader.readAsDataURL(blob);
-          });
-        }
-      }
-    } catch (_error) {
-      dataUri = null;
-    }
-    fontDataUriCache.set(url, dataUri);
-    return dataUri;
-  }
-
-  function collectFontFaceRuleTexts() {
-    const rules = [];
-    for (const sheet of document.styleSheets) {
-      let cssRules;
-      try {
-        cssRules = sheet.cssRules;
-      } catch (_error) {
-        continue;
-      }
-      if (!cssRules) continue;
-      for (const rule of cssRules) {
-        const cssText = rule.cssText || "";
-        if (cssText.startsWith("@font-face")) rules.push(cssText);
-      }
-    }
-    return rules;
-  }
-
-  async function buildInlinedFontCss() {
-    const ruleTexts = collectFontFaceRuleTexts();
-    if (ruleTexts.length === 0) return null;
-
-    const resolved = ruleTexts.map((cssText) => {
-      if (!SRC_DECLARATION_RE.test(cssText)) return null;
-      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
-      if (!srcMatch) return null;
-      const url = extractFontUrl(srcMatch[1]);
-      if (!url) return null;
-      try {
-        return { cssText, url: new URL(url, document.baseURI).href };
-      } catch (_error) {
-        return null;
-      }
-    });
-
-    const dataUris = await Promise.all(
-      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
-    );
-
-    const inlined = [];
-    let totalBytes = 0;
-    for (let index = 0; index < resolved.length; index += 1) {
-      const entry = resolved[index];
-      const dataUri = dataUris[index];
-      if (!entry || !dataUri) continue;
-      const approxBytes = dataUri.length * 0.75;
-      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
-      totalBytes += approxBytes;
-      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
-    }
-    return inlined.length > 0 ? inlined.join("\n") : null;
-  }
-
-  function stripExternal(clone) {
-    const images = clone.querySelectorAll("img");
-    for (let index = 0; index < images.length; index += 1) {
-      const src = images[index].getAttribute("src");
-      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
-    }
-
-    const elements = clone.querySelectorAll("*");
-    for (let index = 0; index < elements.length; index += 1) {
-      const style = elements[index].style.cssText;
-      if (style && style.includes("url(")) {
-        elements[index].style.cssText = style.replace(
-          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
-          "none",
-        );
-      }
-    }
-  }
-
-  function emitScroll() {
-    scrollRaf = 0;
-    if (!scrollForwarding) return;
-    postToTrustedTop({
-      type: "INLINE_EDIT_SCROLL",
-      scrollX: window.scrollX,
-      scrollY: window.scrollY,
-    });
-  }
-
-  window.addEventListener(
-    "scroll",
-    function () {
-      if (!scrollForwarding || scrollRaf) return;
-      scrollRaf = requestAnimationFrame(emitScroll);
-    },
-    { passive: true, capture: true },
-  );
-
-  async function handleCaptureRequest(event) {
-    const requestId = event.data.requestId;
-    const scrollX = window.scrollX;
-    const scrollY = window.scrollY;
-    const width = window.innerWidth;
-    const height = window.innerHeight;
-
-    function postResult(dataUrl) {
-      postToTrustedTop({
-        type: "INLINE_EDIT_SCREENSHOT_RESULT",
-        requestId,
-        dataUrl,
-        scrollX,
-        scrollY,
-      });
-    }
-
-    try {
-      // Wait for any pending web fonts to resolve so both inline metrics and
-      // the @font-face inlining below see the same loaded faces.
-      if (document.fonts && document.fonts.ready) {
-        try {
-          await document.fonts.ready;
-        } catch (_error) {}
-      }
-
-      const clone = document.documentElement.cloneNode(true);
-      inlineAll(document.documentElement, clone);
-
-      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
-      for (let index = 0; index < removedNodes.length; index += 1) {
-        removedNodes[index].remove();
-      }
-
-      stripExternal(clone);
-
-      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
-      // can resolve them — external font URLs aren't fetched during
-      // foreignObject rendering, which would otherwise force a fallback face
-      // and change text metrics.
-      const inlinedFontCss = await buildInlinedFontCss();
-      if (inlinedFontCss) {
-        const styleEl = document.createElement("style");
-        styleEl.textContent = inlinedFontCss;
-        const head = clone.querySelector("head");
-        if (head) head.appendChild(styleEl);
-        else clone.insertBefore(styleEl, clone.firstChild);
-      }
-
-      const html = new XMLSerializer().serializeToString(clone);
-      const svg =
-        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
-        '<foreignObject width="100%" height="100%">' +
-        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
-        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
-        html +
-        "</div></div></foreignObject></svg>";
-      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
-      const image = new Image();
-      image.onload = function () {
-        const canvas = document.createElement("canvas");
-        canvas.width = width;
-        canvas.height = height;
-        canvas.getContext("2d").drawImage(image, 0, 0);
-        postResult(canvas.toDataURL("image/png"));
-      };
-      image.onerror = function () {
-        postResult(null);
-      };
-      image.src = svgUrl;
-    } catch (_error) {
-      postResult(null);
-    }
-  }
-
-  window.addEventListener("message", function (event) {
-    if (!event.data) return;
-    // Only accept messages from the direct parent frame. Blocks sibling /
-    // unrelated-window postMessage senders that could otherwise reach us.
-    if (event.source !== window.parent) return;
-
-    const trustedParentOrigin = getTrustedParentOrigin(event);
-    if (!trustedParentOrigin) return;
-    trustedTopOrigin = trustedParentOrigin;
-
-    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
-      scrollForwarding = true;
-      emitScroll();
-      return;
-    }
-
-    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
-      scrollForwarding = false;
-      if (scrollRaf) cancelAnimationFrame(scrollRaf);
-      scrollRaf = 0;
-      return;
-    }
-
-    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
-
-    handleCaptureRequest(event);
-  });
-})();
-
-
-</script></body>
+<!-- TODO: Яндекс.Метрика — вставить счётчик с реальным ID
+<script type="text/javascript">
+  // ym(XXXXXX, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+</script>
+-->
+</body>
 </html>
